@@ -1,0 +1,11 @@
+target/
+node_modules/
+dist/
+
+# Environment and sensitive configuration
+.env
+.env.*
+!.env.example
+
+# Application credentials
+backend/src/main/resources/application.properties
