@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: edutrack-backend
+    runtime: docker
+    rootDir: backend
+    plan: free
+    envVars:
+      - key: SPRING_DATASOURCE_URL
+        sync: false
+      - key: SPRING_DATASOURCE_USERNAME
+        sync: false
+      - key: SPRING_DATASOURCE_PASSWORD
+        sync: false
+      - key: SPRING_JPA_HIBERNATE_DDL_AUTO
+        value: update
+      - key: SPRING_JPA_OPEN_IN_VIEW
+        value: "false"
+      - key: APP_JWT_SECRET
+        sync: false
+      - key: APP_JWT_EXPIRATION_MS
+        value: "86400000"
+      - key: APP_CORS_ORIGIN
+        sync: false
+      - key: APP_COOKIE_SECURE
+        value: "true"
+      - key: APP_COOKIE_SAMESITE
+        value: None
+      - key: APP_ATTENDANCE_THRESHOLD
+        value: "75"
+      - key: APP_ATTENDANCE_COUNT_LATE_AS_ATTENDED
+        value: "true"
+      - key: APP_ADMIN_USERNAME
+        sync: false
+      - key: APP_ADMIN_PASSWORD
+        sync: false
